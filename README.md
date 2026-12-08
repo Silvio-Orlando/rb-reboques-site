@@ -36,6 +36,6 @@ Enquanto `VITE_ORCAMENTO_URL` estiver vazio, os botões de orçamento abrem o Wh
 
 ## Publicar no Coolify
 
-1. *New Resource → Repository*, branch `main`, **Build Pack: Dockerfile**, **Base Directory: `/Site`**, porta `80`.
+1. *New Resource → Repository*, aponte para este repositório, branch `main`, **Build Pack: Dockerfile**, porta `80`.
 2. Em *Environment Variables*, crie `VITE_ORCAMENTO_URL` como **Build Variable**, com o endereço da aplicação de orçamento.
 3. Configure o domínio e faça o deploy.
