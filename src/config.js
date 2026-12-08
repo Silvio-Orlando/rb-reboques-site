@@ -5,10 +5,10 @@
 
 /**
  * Endereço da aplicação de orçamento (gera o PDF).
- * Defina VITE_ORCAMENTO_URL no .env ou nas Build Variables do Coolify (ou escreva o endereço aqui).
- * Enquanto estiver vazio, os botões de orçamento abrem o WhatsApp.
+ * Padrão: https://rbreboques.lauds.tech/ . Para trocar sem mexer no código, defina VITE_ORCAMENTO_URL
+ * no .env ou nas Build Variables do Coolify.
  */
-const URL_APP = import.meta.env.VITE_ORCAMENTO_URL || "";
+const URL_APP = import.meta.env.VITE_ORCAMENTO_URL || "https://rbreboques.lauds.tech/";
 
 export const EMPRESA = {
   nome: "RB Reboques & Soldas",

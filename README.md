@@ -32,10 +32,10 @@ npm run preview  # serve o dist/
 | [`src/styles.css`](src/styles.css) | Cores (mesmas do painel: `--accent` âmbar sobre fundo escuro) e layout |
 | [`public/assets/`](public/assets) | Logos e favicon |
 
-Enquanto `VITE_ORCAMENTO_URL` estiver vazio, os botões de orçamento abrem o WhatsApp.
+Os botões de orçamento abrem https://rbreboques.lauds.tech/. Para trocar, defina `VITE_ORCAMENTO_URL`.
 
 ## Publicar no Coolify
 
 1. *New Resource → Repository*, aponte para este repositório, branch `main`, **Build Pack: Dockerfile**, porta `80`.
-2. Em *Environment Variables*, crie `VITE_ORCAMENTO_URL` como **Build Variable**, com o endereço da aplicação de orçamento.
+2. (Opcional) Em *Environment Variables*, crie `VITE_ORCAMENTO_URL` como **Build Variable** para trocar o endereço do orçamento.
 3. Configure o domínio e faça o deploy.
